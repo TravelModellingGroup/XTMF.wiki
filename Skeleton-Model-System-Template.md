@@ -6,9 +6,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BrendanTestModule
+namespace TestNamespace
 {
-    public class BrendanTestModule : XTMF.IModelSystemTemplate
+    public class TestModuleTemplate : XTMF.IModelSystemTemplate
     {
         public string InputBaseDirectory
         {
@@ -19,7 +19,7 @@ namespace BrendanTestModule
         {
             get
             {
-                return "Brendan Test Module";
+                return "Test Module Template";
                
             }
             set { }
@@ -66,7 +66,7 @@ namespace BrendanTestModule
 
         public void Start()
         {
-            Console.WriteLine("Brendan Test Module start.");
+            Console.WriteLine("start.");
         }
     }
 }
